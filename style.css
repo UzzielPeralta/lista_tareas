@@ -1,0 +1,50 @@
+.body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.container {
+  background-color: white;
+  padding: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.formulario {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.input-tarea {
+  flex: 1;
+  padding: 8px;
+}
+
+.boton-agregar {
+  padding: 8px;
+}
+
+.lista-tareas {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-tareas li {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.lista-tareas li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
